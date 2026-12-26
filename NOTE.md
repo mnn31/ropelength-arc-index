@@ -299,7 +299,7 @@ Taken from [V] as it stands:
 * Lemma 4.1 (non-return) and Proposition 4.2 (Stages A and B): his proofs, applied to cells a x a/2. They use only
   convex cells with disjoint interiors, diameter < 2, L > 4 delta, and (G1) to (G3).
 * Proposition 5.1: step 1 (polygon), step 2 (b), (c) (straight, flat), steps 3 and 4 (the two comb trees and the
-  open book), used as they stand for flat arcs in the shrunk cells and connectors that are graphs over disjoint
+  open book; step 4 as read in remark 4 of section 6), used for flat arcs in the shrunk cells and connectors that are graphs over disjoint
   plan arcs. His bound R(K) >= sqrt 2 alpha(K) is the case of this note in which nothing new is needed.
 
 New here:
@@ -329,6 +329,21 @@ pairwise far points; that range needs a further idea.
 
 3. Float checks, which are not part of the proof, are in the folder sim/: a run of steps 1 and 2 on thick polygons
 with the knot type compared before and after, and a random test of Lemma 2.1.
+
+4. How step 4 of [V, Prop. 5.1] is read. There the curve becomes a union of h arcs, one in each of h strips
+C_theta x R, where C_theta are the circular arcs in the plane between two poles, and the binding is given as the two
+vertical lines over the poles together with infinity. Those two lines and infinity form two circles that share a
+point, not one, so the last sentence needs a short repair; the statement alpha(K) <= h is not affected. Put the poles
+at (-rho, 0), (rho, 0), rho > 1, and squeeze all heights into [-1, 1]. Let C be the round circle of radius rho about 0
+in the plane y = 0, and let the pages be the spherical caps bounded by C (the standard open book with unknotted
+binding). The cap of the sphere with centre (0, k, 0) meets the plane z = t in a circular arc between
+(-lambda rho, 0, t) and (lambda rho, 0, t), lambda = sqrt(1 - t^2/rho^2), with centre (0, k, t). Its bipolar angle
+theta' satisfies cot theta' = k/(lambda rho), while at t = 0 the angle theta of the same cap has cot theta = k/rho.
+So the level preserving map that scales the plane at height t by lambda and then moves every bipolar arc of angle
+theta to the one with cot theta' = (cot theta)/lambda is a homeomorphism of the slab |z| <= 1, continuous in t and the
+identity at t = 0. It is isotopic to the identity (replace t by st, 0 <= s <= 1, in lambda), takes the two pole lines
+into C and every strip into one cap. The curve is now a union of h arcs, one in each of h pages, with ends on the
+binding C, and every end point is used by exactly two arcs: an arc presentation with h arcs.
 
 ## References
 
