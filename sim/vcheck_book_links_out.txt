@@ -1,0 +1,24 @@
+grid 5 x 5, passes per component [12, 12], 400 trials, seed 2, control ''
+{'same': 400, 'different': 0, 'selfcheck_bad': 0, 'linked': 259, 'nonzero_lk': 244}
+distinct invariant values of the flat forms: 40; most common: [(((0,), 0, 0), 139), (((1,), 2, 1), 78), (((-1,), 2, 1), 72), (((0,), 8, 1), 12), (((1,), 6, 3), 12)]
+
+grid 5 x 5, passes per component [10, 10, 8], 300 trials, seed 3, control ''
+{'same': 300, 'different': 0, 'selfcheck_bad': 0, 'linked': 129, 'nonzero_lk': 241}
+distinct invariant values of the flat forms: 99; most common: [(((0, 0, 0), 0, 0), 58), (((1, 0, 0), 0, 0), 29), (((0, -1, 0), 0, 0), 14), (((-1, 0, 0), 0, 0), 14), (((0, 1, 0), 0, 0), 13)]
+
+grid 4 x 4, passes per component [14, 14], 300 trials, seed 4, control ''
+{'same': 300, 'different': 0, 'selfcheck_bad': 0, 'linked': 273, 'nonzero_lk': 231}
+distinct invariant values of the flat forms: 149; most common: [(((0,), 0, 0), 26), (((1,), 2, 1), 23), (((-1,), 2, 1), 11), (((0,), 8, 1), 11), (((1,), 14, 1), 8)]
+
+grid 5 x 5, passes per component [12, 12], 200 trials, seed 5, control 'up'
+{'same': 63, 'different': 137, 'selfcheck_bad': 0, 'linked': 118, 'nonzero_lk': 114}
+distinct invariant values of the flat forms: 21; most common: [(((0,), 0, 0), 82), (((1,), 2, 1), 42), (((-1,), 2, 1), 41), (((-2,), 4, 1), 7), (((2,), 4, 5), 6)]
+
+grid 5 x 5, passes per component [12, 12], 200 trials, seed 6, control 'row'
+{'same': 7, 'different': 193, 'selfcheck_bad': 0, 'linked': 130, 'nonzero_lk': 122}
+distinct invariant values of the flat forms: 26; most common: [(((0,), 0, 0), 70), (((1,), 2, 1), 43), (((-1,), 2, 1), 31), (((-2,), 4, 1), 7), (((-2,), 4, 5), 6)]
+
+grid 6 x 6, passes per component [16, 14], 200 trials, seed 7, control ''
+{'same': 200, 'different': 0, 'selfcheck_bad': 0, 'linked': 99, 'nonzero_lk': 90}
+distinct invariant values of the flat forms: 28; most common: [(((0,), 0, 0), 101), (((1,), 2, 1), 30), (((-1,), 2, 1), 26), (((0,), 8, 1), 7), (((1,), 6, 3), 4)]
+

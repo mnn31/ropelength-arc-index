@@ -28,16 +28,21 @@ Section 5 of NOTE.md lists what is used from [V] as it stands and what is new.
 
 * NOTE.md: the full text (statement, sections 1 to 4 with all proofs, the list of what is taken from [V],
   remarks, references).
+* LINKS.md: the same bound for links, R(L) >= (4/sqrt 5) alpha(L) for every link L and
+  R(L) >= (4/sqrt 5)(c(L) + 2) for every alternating link L. Not peer reviewed; it uses NOTE.md and [V].
 * sim/: float checks. NOT part of the proof.
   * lemma21_check.py, lemma21_out.txt: random test of Lemma 2.1 (far pairs in a cell). `python3 lemma21_check.py`
   * curve.py: thick polygons of torus knots.
   * reduce_test.py, reduce_out.txt: steps 1 and 2 of section 3 run on thick polygons in 1,800 random positions,
     with the properties (P0), (P1), the assignment of crossings and the knot type checked at the end.
     `python3 reduce_test.py p q a positions seed`, for example `python3 reduce_test.py 2 3 1.75 200 1`
+  * vcheck_book_links.py, vcheck_book_links_out.txt: random test of the open book step for links (section 7.3 of
+    LINKS.md). `python3 vcheck_book_links.py 5 "12,12" 400 2`
   Needs Python 3 with numpy.
 
 ## What is and is not checked
 
-The proof is a written argument with no computer part, and was prepared with the help of Claude (Anthropic). It is not peer reviewed and not formally verified. The float
+The proofs are written arguments with no computer part, and were prepared with the help of Claude (Anthropic).
+They are not peer reviewed and not formally verified. The float
 checks above found no violation, but the sample curves are loose (their wall count is far above the arc index), so
 the runs test the bookkeeping of the reduction, not the bound itself.
