@@ -370,7 +370,7 @@ of length about 4 pi + 4 each has c = 2(n - 1), about 8.3 per crossing against 1
 
 ## 9. What is and is not checked
 
-* The proof is a written argument with no computer part, prepared with the help of Claude (Anthropic). Nothing is
+* The proof is a written argument with no computer part. Nothing is
   formally verified, and the text is not peer reviewed. It rests on [V], which is
   not peer reviewed either, and on NOTE.
 * Section 5 is written out from the proof of [V, Lemma 3.2] line by line; the three parts of V and the sets E_k

@@ -42,7 +42,7 @@ Section 5 of NOTE.md lists what is used from [V] as it stands and what is new.
 
 ## What is and is not checked
 
-The proofs are written arguments with no computer part, and were prepared with the help of Claude (Anthropic).
+The proofs are written arguments with no computer part.
 They are not peer reviewed and not formally verified. The float
 checks above found no violation, but the sample curves are loose (their wall count is far above the arc index), so
 the runs test the bookkeeping of the reduction, not the bound itself.
